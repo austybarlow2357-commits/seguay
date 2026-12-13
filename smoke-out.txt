@@ -1,0 +1,2 @@
+lambo=6 segway=1 renderers=159 player=True
+PASS
