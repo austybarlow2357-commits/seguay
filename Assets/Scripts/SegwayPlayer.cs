@@ -27,7 +27,7 @@ namespace Seguay
         {
             _rb = GetComponent<Rigidbody>();
             _rb.mass = 1.2f;               // Segway + cop, roughly
-            _rb.angularDrag = 5f;
+            _rb.angularDamping = 5f;
             _rb.collisionDetectionMode = CollisionDetectionMode.ContinuousDynamic;
             _visual = transform.Find("Visual");
         }
